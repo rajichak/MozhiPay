@@ -1,4 +1,4 @@
-# BolPay — Voice-First Electricity Bill Assistant
+# VaniPay — Voice-First Electricity Bill Assistant
 
 BolPay is a voice-first prototype that helps Indian households check and pay
 electricity bills by speaking in English, Hindi, Tamil, or Telugu.
